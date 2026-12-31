@@ -162,7 +162,7 @@ export function renderHomePage() {
         <a class="btn" href="#fit-calc">Check My Mac Fit &amp; tok/s</a>
         <a class="btn btn-ghost" href="#mac-auditor">Audit Ollama / MLX Config</a>
         <a class="btn btn-ghost" href="#kit-checkout">Get $19 Mac Guard Kit</a>
-        <a class="btn btn-ghost" href="${HUB_URL}/?tier=starter#bundle-checkout">All-125-Kit ($59) / $9 Starter</a>
+        <a class="btn btn-ghost" href="${HUB_URL}/?tier=starter#bundle-checkout">All-126-Kit ($59) / $9 Starter</a>
         <a class="btn btn-ghost" href="https://psyverse.fun/pay?sku=sovereign-ai#arsenal">Digital Vending</a>
       </div>
     </section>
