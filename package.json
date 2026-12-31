@@ -1,0 +1,32 @@
+{
+  "name": "macinfer-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency Apple Silicon unified-memory LLM sizing, Ollama/MLX swap-thrashing auditor, roofline tok/s & cloud break-even oracle via x402 ($0.01 Base USDC), MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "macinfer-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "apple-silicon",
+    "local-llm",
+    "mlx",
+    "ollama",
+    "llama-cpp",
+    "unified-memory",
+    "iogpu-wired-limit",
+    "quantization",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

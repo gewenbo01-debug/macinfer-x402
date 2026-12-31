@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/macinfer-x402",
+  "description": "Audit Apple Silicon LLM memory, Ollama/MLX swap risks, tok/s & cloud break-even via MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/macinfer-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://macinfer.psyverse.fun/mcp"
+    }
+  ]
+}
