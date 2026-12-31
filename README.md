@@ -1,5 +1,7 @@
 # MacInfer x402 · Apple Silicon Unified-Memory LLM Sizing, Swap-Guard & Cloud Break-Even Oracle
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-macinfer-x402-b0ddacfc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-macinfer-x402-b0ddacfc)
+
 Zero-dependency M1–M5 Apple Silicon unified-memory headroom calculator, 10-rule Ollama/MLX swap-thrashing & `Q2_K` quantization auditor (`MAC-01..MAC-10`), roofline `tok/s` estimator, and local vs cloud API break-even oracle over REST, x402 Base USDC (`$0.01`), Streamable HTTP MCP, and local `stdio` CLI.
 
 ## Links
